@@ -1,0 +1,5 @@
+{
+  "name": "Passport Photo Gen",
+  "description": "Generate passport size photos in seconds using AI.",
+  "requestFramePermissions": []
+}
